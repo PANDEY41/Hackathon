@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #E67E22; /* orange-600 */
+  --color-primary-50: #FDF2E9;
+  --color-primary-100: #FCE4CA;
+  --color-primary-200: #F9C74F;
+  --color-primary-300: #F6A623;
+  --color-primary-400: #F39C12;
+  --color-primary-500: #E67E22; /* orange-600 */
+  --color-primary-600: #D35400;
+  --color-primary-700: #BA4A00;
+  --color-primary-800: #A04000;
+  --color-primary-900: #873600;
+
+  /* Secondary Colors */
+  --color-secondary: #2980B9; /* blue-600 */
+  --color-secondary-50: #EBF8FF;
+  --color-secondary-100: #BEE3F8;
+  --color-secondary-200: #90CDF4;
+  --color-secondary-300: #63B3ED;
+  --color-secondary-400: #4299E1;
+  --color-secondary-500: #3182CE;
+  --color-secondary-600: #2980B9; /* blue-600 */
+  --color-secondary-700: #2C5282;
+  --color-secondary-800: #2A4365;
+  --color-secondary-900: #1A365D;
+
+  /* Accent Colors */
+  --color-accent: #F39C12; /* yellow-500 */
+  --color-accent-50: #FFFBEB;
+  --color-accent-100: #FEF3C7;
+  --color-accent-200: #FDE68A;
+  --color-accent-300: #FCD34D;
+  --color-accent-400: #FBBF24;
+  --color-accent-500: #F39C12; /* yellow-500 */
+  --color-accent-600: #D97706;
+  --color-accent-700: #B45309;
+  --color-accent-800: #92400E;
+  --color-accent-900: #78350F;
+
+  /* Background Colors */
+  --color-background: #FEFEFE; /* gray-50 */
+  --color-surface: #F8F9FA; /* gray-100 */
+
+  /* Text Colors */
+  --color-text-primary: #2C3E50; /* slate-800 */
+  --color-text-secondary: #7F8C8D; /* gray-500 */
+
+  /* Status Colors */
+  --color-success: #27AE60; /* green-600 */
+  --color-success-50: #F0FDF4;
+  --color-success-100: #DCFCE7;
+  --color-success-200: #BBF7D0;
+  --color-success-300: #86EFAC;
+  --color-success-400: #4ADE80;
+  --color-success-500: #22C55E;
+  --color-success-600: #27AE60; /* green-600 */
+  --color-success-700: #15803D;
+  --color-success-800: #166534;
+  --color-success-900: #14532D;
+
+  --color-warning: #E74C3C; /* red-500 */
+  --color-warning-50: #FEF2F2;
+  --color-warning-100: #FEE2E2;
+  --color-warning-200: #FECACA;
+  --color-warning-300: #FCA5A5;
+  --color-warning-400: #F87171;
+  --color-warning-500: #E74C3C; /* red-500 */
+  --color-warning-600: #DC2626;
+  --color-warning-700: #B91C1C;
+  --color-warning-800: #991B1B;
+  --color-warning-900: #7F1D1D;
+
+  --color-error: #C0392B; /* red-700 */
+  --color-error-50: #FEF2F2;
+  --color-error-100: #FEE2E2;
+  --color-error-200: #FECACA;
+  --color-error-300: #FCA5A5;
+  --color-error-400: #F87171;
+  --color-error-500: #EF4444;
+  --color-error-600: #DC2626;
+  --color-error-700: #C0392B; /* red-700 */
+  --color-error-800: #991B1B;
+  --color-error-900: #7F1D1D;
+
+  /* Border Colors */
+  --color-border: #E1E8ED; /* gray-300 */
+  --color-border-light: #F3F4F6; /* gray-200 */
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .font-accent {
+    font-family: 'Kalam', cursive;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 ease-out hover:bg-primary-600 focus:ring-2 focus:ring-primary-300 focus:outline-none;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 ease-out hover:bg-secondary-600 focus:ring-2 focus:ring-secondary-300 focus:outline-none;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold transition-all duration-300 ease-out hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary-300 focus:outline-none;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 transition-all duration-300 ease-out hover:shadow-md;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-300 focus:border-primary transition-all duration-200 ease-out outline-none;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .transition-smooth {
+    transition: all 300ms ease-out;
+  }
+
+  .transition-quick {
+    transition: all 200ms ease-out;
+  }
+}

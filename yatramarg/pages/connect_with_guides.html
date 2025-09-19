@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect with Local Guides - YatraMarg</title>
+    <meta name="description" content="Connect with verified local guides across India. Find heritage experts, food connoisseurs, adventure leaders, and cultural ambassadors for authentic travel experiences." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fyatramarg4997back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <nav class="bg-white shadow-soft sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="homepage.html" class="flex items-center space-x-2">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                        <span class="text-xl font-bold text-primary font-accent">YatraMarg</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-quick">Home</a>
+                    <a href="explore_stays.html" class="text-text-secondary hover:text-primary transition-quick">Explore Stays</a>
+                    <a href="connect_with_guides.html" class="text-primary font-semibold">Find Guides</a>
+                    <a href="community_stories.html" class="text-text-secondary hover:text-primary transition-quick">Community</a>
+                    <a href="plan_your_journey.html" class="text-text-secondary hover:text-primary transition-quick">Plan Journey</a>
+                    <a href="about_yatra_marg.html" class="text-text-secondary hover:text-primary transition-quick">About</a>
+                </div>
+
+                <!-- Safety & CTA -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <button class="flex items-center space-x-1 text-success-600 hover:text-success-700 transition-quick">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 1L5 6v4c0 5.55 3.84 9.74 9 9.74s9-4.19 9-9.74V6l-5-5z"/>
+                        </svg>
+                        <span class="text-sm font-medium">Safety Hub</span>
+                    </button>
+                    <button class="btn-primary">Start Journey</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-secondary hover:text-primary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-border">
+            <div class="px-4 py-2 space-y-2">
+                <a href="homepage.html" class="block py-2 text-text-secondary">Home</a>
+                <a href="explore_stays.html" class="block py-2 text-text-secondary">Explore Stays</a>
+                <a href="connect_with_guides.html" class="block py-2 text-primary font-semibold">Find Guides</a>
+                <a href="community_stories.html" class="block py-2 text-text-secondary">Community</a>
+                <a href="plan_your_journey.html" class="block py-2 text-text-secondary">Plan Journey</a>
+                <a href="about_yatra_marg.html" class="block py-2 text-text-secondary">About</a>
+                <div class="pt-2 border-t border-border">
+                    <button class="w-full btn-primary mb-2">Start Journey</button>
+                    <button class="w-full flex items-center justify-center space-x-1 text-success-600 py-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 1L5 6v4c0 5.55 3.84 9.74 9 9.74s9-4.19 9-9.74V6l-5-5z"/>
+                        </svg>
+                        <span class="text-sm font-medium">Safety Hub</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" fill="none">
+                <defs>
+                    <pattern id="hero-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <circle cx="10" cy="10" r="1" fill="currentColor" class="text-primary"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#hero-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+            <div class="text-center">
+                <h1 class="text-4xl lg:text-5xl font-bold text-text-primary mb-4">
+                    Connect with <span class="text-gradient">Local Guides</span>
+                </h1>
+                <p class="text-lg text-text-secondary mb-8 max-w-3xl mx-auto">
+                    Discover authentic India through the eyes of verified local experts. From heritage tours to hidden gems, 
+                    our community of guides offers personalized experiences that transform your journey.
+                </p>
+
+                <!-- Trust Stats -->
+                <div class="flex flex-wrap justify-center gap-8 mb-8">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary">2,000+</div>
+                        <div class="text-sm text-text-secondary">Verified Guides</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-secondary">50+</div>
+                        <div class="text-sm text-text-secondary">Cities Covered</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-success">4.9/5</div>
+                        <div class="text-sm text-text-secondary">Average Rating</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-accent-700">100%</div>
+                        <div class="text-sm text-text-secondary">Background Verified</div>
+                    </div>
+                </div>
+
+                <!-- Safety Badge -->
+                <div class="inline-flex items-center space-x-2 bg-success-50 text-success-700 px-4 py-2 rounded-full">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 1L5 6v4c0 5.55 3.84 9.74 9 9.74s9-4.19 9-9.74V6l-5-5z"/>
+                    </svg>
+                    <span class="text-sm font-medium">All guides are safety verified & background checked</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section class="py-8 bg-white border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-2xl mx-auto">
+                    <input type="text" placeholder="Search by destination, expertise, or guide name..." class="input-field pl-12 pr-4 text-lg" id="guide-search" />
+                    <svg class="absolute left-4 top-1/2 transform -translate-y-1/2 w-6 h-6 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 mb-6">
+                <button class="filter-tab active" data-filter="all">All Guides</button>
+                <button class="filter-tab" data-filter="heritage">Heritage Expert</button>
+                <button class="filter-tab" data-filter="food">Food Connoisseur</button>
+                <button class="filter-tab" data-filter="adventure">Adventure Leader</button>
+                <button class="filter-tab" data-filter="cultural">Cultural Ambassador</button>
+                <button class="filter-tab" data-filter="women">Women Guides</button>
+                <button class="filter-tab" data-filter="family">Family Friendly</button>
+            </div>
+
+            <!-- Advanced Filters -->
+            <div class="bg-surface rounded-lg p-4">
+                <div class="grid md:grid-cols-4 gap-4">
+                    <!-- Budget Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Budget per day</label>
+                        <select class="input-field">
+                            <option>All Budgets</option>
+                            <option>₹200 - ₹500</option>
+                            <option>₹500 - ₹1,000</option>
+                            <option>₹1,000 - ₹2,000</option>
+                            <option>₹2,000+</option>
+                        </select>
+                    </div>
+
+                    <!-- Group Size -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Group Size</label>
+                        <select class="input-field">
+                            <option>Any Size</option>
+                            <option>Solo (1 person)</option>
+                            <option>Couple (2 people)</option>
+                            <option>Small Group (3-5)</option>
+                            <option>Large Group (6+)</option>
+                        </select>
+                    </div>
+
+                    <!-- Language -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Languages</label>
+                        <select class="input-field">
+                            <option>Any Language</option>
+                            <option>English + Hindi</option>
+                            <option>English + Local</option>
+                            <option>Multiple Languages</option>
+                        </select>
+                    </div>
+
+                    <!-- Availability -->
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">Availability</label>
+                        <select class="input-field">
+                            <option>Any Time</option>
+                            <option>Available Today</option>
+                            <option>Available This Week</option>
+                            <option>Flexible Schedule</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center mt-4">
+                    <button class="text-text-secondary hover:text-primary transition-quick flex items-center space-x-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                        <span class="text-sm">Reset Filters</span>
+                    </button>
+                    <div class="text-sm text-text-secondary">
+                        Showing <span class="font-semibold text-text-primary">247</span> guides
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Guides Section -->
+    <section class="py-8 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-2xl font-bold text-text-primary">Featured Guides This Month</h2>
+                <div class="flex items-center space-x-2 text-sm text-text-secondary">
+                    <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                    </svg>
+                    <span>Based on community ratings & seasonal relevance</span>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Featured Guide 1 -->
+                <div class="card hover:shadow-card-hover transition-smooth border-2 border-accent-200">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" alt="Ravi Kumar - Heritage Expert" class="w-full h-48 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=400'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-medium">
+                            ⭐ Featured
+                        </div>
+                        <div class="absolute top-3 right-3 bg-success text-white px-2 py-1 rounded-full text-xs font-medium">
+                            Verified
+                        </div>
+                    </div>
+
+                    <div class="flex items-start justify-between mb-3">
+                        <div>
+                            <h3 class="text-lg font-semibold text-text-primary">Ravi Kumar</h3>
+                            <p class="text-text-secondary text-sm">Heritage Expert • 8 years experience</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium">4.9</span>
+                            </div>
+                            <div class="text-xs text-text-secondary">127 reviews</div>
+                        </div>
+                    </div>
+
+                    <!-- Specialization Badges -->
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="px-2 py-1 bg-primary-50 text-primary text-xs rounded-full">Heritage Tours</span>
+                        <span class="px-2 py-1 bg-secondary-50 text-secondary text-xs rounded-full">Photography</span>
+                        <span class="px-2 py-1 bg-accent-50 text-accent-700 text-xs rounded-full">Local Cuisine</span>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="flex items-center space-x-2 mb-3">
+                        <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+                        </svg>
+                        <span class="text-sm text-text-secondary">English, Hindi, Rajasthani</span>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        "Passionate about sharing Rajasthan's rich history. I'll take you to hidden palaces and authentic local markets that tourists never see."
+                    </p>
+
+                    <!-- Location & Pricing -->
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Jaipur, Rajasthan</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-lg font-bold text-primary">₹1,500</div>
+                            <div class="text-xs text-text-secondary">per day</div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary">
+                            <svg class="inline w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                            Message
+                        </button>
+                        <button class="btn-outline">View Profile</button>
+                    </div>
+
+                    <!-- Special Offers -->
+                    <div class="mt-3 p-2 bg-success-50 rounded-lg">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z"/>
+                            </svg>
+                            <span class="text-sm text-success font-medium">Hidden Gems Tour - Special Winter Package</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Guide 2 -->
+                <div class="card hover:shadow-card-hover transition-smooth border-2 border-accent-200">
+                    <div class="relative mb-4">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Maya Nair - Food Connoisseur" class="w-full h-48 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=400&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-medium">
+                            ⭐ Featured
+                        </div>
+                        <div class="absolute top-3 right-3 bg-success text-white px-2 py-1 rounded-full text-xs font-medium">
+                            Verified
+                        </div>
+                        <div class="absolute bottom-3 left-3 bg-secondary text-white px-2 py-1 rounded-full text-xs font-medium">
+                            👩 Women Guide
+                        </div>
+                    </div>
+
+                    <div class="flex items-start justify-between mb-3">
+                        <div>
+                            <h3 class="text-lg font-semibold text-text-primary">Maya Nair</h3>
+                            <p class="text-text-secondary text-sm">Food Connoisseur • 6 years experience</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium">4.8</span>
+                            </div>
+                            <div class="text-xs text-text-secondary">89 reviews</div>
+                        </div>
+                    </div>
+
+                    <!-- Specialization Badges -->
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="px-2 py-1 bg-success-50 text-success text-xs rounded-full">Food Tours</span>
+                        <span class="px-2 py-1 bg-secondary-50 text-secondary text-xs rounded-full">Cooking Classes</span>
+                        <span class="px-2 py-1 bg-accent-50 text-accent-700 text-xs rounded-full">Spice Markets</span>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="flex items-center space-x-2 mb-3">
+                        <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+                        </svg>
+                        <span class="text-sm text-text-secondary">English, Hindi, Malayalam</span>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        "Kerala's culinary secrets passed down through generations. Join me for authentic cooking experiences with local families."
+                    </p>
+
+                    <!-- Location & Pricing -->
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Kochi, Kerala</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-lg font-bold text-primary">₹1,200</div>
+                            <div class="text-xs text-text-secondary">per day</div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary">
+                            <svg class="inline w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                            Message
+                        </button>
+                        <button class="btn-outline">View Profile</button>
+                    </div>
+
+                    <!-- Special Offers -->
+                    <div class="mt-3 p-2 bg-success-50 rounded-lg">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z"/>
+                            </svg>
+                            <span class="text-sm text-success font-medium">Local Family Dinner Experience Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Guide 3 -->
+                <div class="card hover:shadow-card-hover transition-smooth border-2 border-accent-200">
+                    <div class="relative mb-4">
+                        <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="Arjun Singh - Adventure Leader" class="w-full h-48 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-medium">
+                            ⭐ Featured
+                        </div>
+                        <div class="absolute top-3 right-3 bg-success text-white px-2 py-1 rounded-full text-xs font-medium">
+                            Verified
+                        </div>
+                        <div class="absolute bottom-3 left-3 bg-warning text-white px-2 py-1 rounded-full text-xs font-medium">
+                            👨‍👩‍👧‍👦 Family Friendly
+                        </div>
+                    </div>
+
+                    <div class="flex items-start justify-between mb-3">
+                        <div>
+                            <h3 class="text-lg font-semibold text-text-primary">Arjun Singh</h3>
+                            <p class="text-text-secondary text-sm">Adventure Leader • 10 years experience</p>
+                        </div>
+                        <div class="text-right">
+                            <div class="flex items-center space-x-1">
+                                <svg class="w-4 h-4 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                </svg>
+                                <span class="text-sm font-medium">5.0</span>
+                            </div>
+                            <div class="text-xs text-text-secondary">156 reviews</div>
+                        </div>
+                    </div>
+
+                    <!-- Specialization Badges -->
+                    <div class="flex flex-wrap gap-2 mb-3">
+                        <span class="px-2 py-1 bg-success-50 text-success text-xs rounded-full">Mountain Treks</span>
+                        <span class="px-2 py-1 bg-warning-50 text-warning text-xs rounded-full">Adventure Sports</span>
+                        <span class="px-2 py-1 bg-accent-50 text-accent-700 text-xs rounded-full">Camping</span>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="flex items-center space-x-2 mb-3">
+                        <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+                        </svg>
+                        <span class="text-sm text-text-secondary">English, Hindi, Pahari</span>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        "Himachal's mountains are my playground. Safe adventures with breathtaking views and local mountain culture for all ages."
+                    </p>
+
+                    <!-- Location & Pricing -->
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-4 h-4 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span class="text-sm text-text-secondary">Manali, Himachal</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-lg font-bold text-primary">₹2,000</div>
+                            <div class="text-xs text-text-secondary">per day</div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary">
+                            <svg class="inline w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                            Message
+                        </button>
+                        <button class="btn-outline">View Profile</button>
+                    </div>
+
+                    <!-- Special Offers -->
+                    <div class="mt-3 p-2 bg-success-50 rounded-lg">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z"/>
+                            </svg>
+                            <span class="text-sm text-success font-medium">Winter Trekking Special - Family Packages Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Guides Grid -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-2xl font-bold text-text-primary">All Verified Guides</h2>
+                <div class="flex items-center space-x-4">
+                    <select class="input-field text-sm">
+                        <option>Sort by: Relevance</option>
+                        <option>Highest Rated</option>
+                        <option>Lowest Price</option>
+                        <option>Most Experienced</option>
+                        <option>Recently Joined</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="guides-grid">
+                <!-- Guide Card 1 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="cultural">
+                    <div class="relative mb-3">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=300&auto=format&fit=crop" alt="Priya Sharma - Cultural Ambassador" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=300'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Priya Sharma</h3>
+                    <p class="text-text-secondary text-sm mb-2">Cultural Ambassador • Delhi</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.7 (45)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹800/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-primary-50 text-primary text-xs rounded-full">Temples</span>
+                        <span class="px-2 py-1 bg-secondary-50 text-secondary text-xs rounded-full">History</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+
+                <!-- Guide Card 2 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="adventure">
+                    <div class="relative mb-3">
+                        <img src="https://images.pexels.com/photos/1040880/pexels-photo-1040880.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Vikram Thakur - Adventure Leader" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Vikram Thakur</h3>
+                    <p class="text-text-secondary text-sm mb-2">Adventure Leader • Rishikesh</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.8 (92)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹1,800/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-success-50 text-success text-xs rounded-full">Rafting</span>
+                        <span class="px-2 py-1 bg-warning-50 text-warning text-xs rounded-full">Trekking</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+
+                <!-- Guide Card 3 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="food women">
+                    <div class="relative mb-3">
+                        <img src="https://images.pixabay.com/photo/2017/06/26/02/47/person-2442565_1280.jpg" alt="Anjali Desai - Food Connoisseur" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=300&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                        <div class="absolute top-2 left-2 bg-secondary text-white px-2 py-1 rounded-full text-xs">
+                            👩 Women
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Anjali Desai</h3>
+                    <p class="text-text-secondary text-sm mb-2">Food Connoisseur • Mumbai</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.9 (67)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹1,000/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-success-50 text-success text-xs rounded-full">Street Food</span>
+                        <span class="px-2 py-1 bg-accent-50 text-accent-700 text-xs rounded-full">Cooking</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+
+                <!-- Guide Card 4 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="heritage family">
+                    <div class="relative mb-3">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=300&auto=format&fit=crop" alt="Rajesh Gupta - Heritage Expert" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=300'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                        <div class="absolute top-2 left-2 bg-warning text-white px-2 py-1 rounded-full text-xs">
+                            👨‍👩‍👧‍👦 Family
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Rajesh Gupta</h3>
+                    <p class="text-text-secondary text-sm mb-2">Heritage Expert • Agra</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.6 (134)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹1,300/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-primary-50 text-primary text-xs rounded-full">Taj Mahal</span>
+                        <span class="px-2 py-1 bg-secondary-50 text-secondary text-xs rounded-full">Monuments</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+
+                <!-- Guide Card 5 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="cultural women">
+                    <div class="relative mb-3">
+                        <img src="https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Kavya Reddy - Cultural Ambassador" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=300&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                        <div class="absolute top-2 left-2 bg-secondary text-white px-2 py-1 rounded-full text-xs">
+                            👩 Women
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Kavya Reddy</h3>
+                    <p class="text-text-secondary text-sm mb-2">Cultural Ambassador • Hyderabad</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.8 (78)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹900/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-primary-50 text-primary text-xs rounded-full">Arts & Crafts</span>
+                        <span class="px-2 py-1 bg-accent-50 text-accent-700 text-xs rounded-full">Textiles</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+
+                <!-- Guide Card 6 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="adventure">
+                    <div class="relative mb-3">
+                        <img src="https://images.pixabay.com/photo/2018/01/21/14/16/woman-3096664_1280.jpg" alt="Rohit Sharma - Adventure Leader" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Rohit Sharma</h3>
+                    <p class="text-text-secondary text-sm mb-2">Adventure Leader • Goa</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.7 (103)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹1,600/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-success-50 text-success text-xs rounded-full">Water Sports</span>
+                        <span class="px-2 py-1 bg-secondary-50 text-secondary text-xs rounded-full">Beach Tours</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+
+                <!-- Guide Card 7 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="food heritage">
+                    <div class="relative mb-3">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop" alt="Suresh Patel - Food & Heritage Expert" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1040880/pexels-photo-1040880.jpeg?auto=compress&cs=tinysrgb&w=300'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Suresh Patel</h3>
+                    <p class="text-text-secondary text-sm mb-2">Food & Heritage • Ahmedabad</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.9 (89)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹1,100/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-success-50 text-success text-xs rounded-full">Gujarati Food</span>
+                        <span class="px-2 py-1 bg-primary-50 text-primary text-xs rounded-full">Old City</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+
+                <!-- Guide Card 8 -->
+                <div class="card hover:shadow-card-hover transition-smooth guide-card" data-category="cultural family">
+                    <div class="relative mb-3">
+                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Meera Singh - Cultural Ambassador" class="w-full h-32 object-cover rounded-lg" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=300&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                            Verified
+                        </div>
+                        <div class="absolute top-2 left-2 bg-warning text-white px-2 py-1 rounded-full text-xs">
+                            👨‍👩‍👧‍👦 Family
+                        </div>
+                    </div>
+
+                    <h3 class="font-semibold text-text-primary mb-1">Meera Singh</h3>
+                    <p class="text-text-secondary text-sm mb-2">Cultural Ambassador • Udaipur</p>
+                    
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-1">
+                            <svg class="w-3 h-3 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-sm font-medium">4.8 (112)</span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-bold text-primary">₹1,400/day</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1 mb-3">
+                        <span class="px-2 py-1 bg-primary-50 text-primary text-xs rounded-full">Palaces</span>
+                        <span class="px-2 py-1 bg-accent-50 text-accent-700 text-xs rounded-full">Folk Arts</span>
+                    </div>
+
+                    <div class="flex space-x-2">
+                        <button class="flex-1 btn-primary text-sm py-2">Message</button>
+                        <button class="btn-outline text-sm py-2 px-3">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-8">
+                <button class="btn-outline">
+                    Load More Guides
+                    <svg class="inline w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Information Section -->
+    <section class="py-12 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-success-50 to-secondary-50 rounded-2xl p-8">
+                <div class="grid lg:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h2 class="text-2xl lg:text-3xl font-bold text-text-primary mb-4">
+                            Your Safety is Our Priority
+                        </h2>
+                        <p class="text-text-secondary mb-6">
+                            Every guide on YatraMarg undergoes comprehensive background verification, safety training, 
+                            and continuous community monitoring to ensure your peace of mind.
+                        </p>
+                        
+                        <!-- Safety Features -->
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 bg-success rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-text-primary">Government ID & Background Verification</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 bg-success rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-text-primary">24/7 Emergency Support & GPS Tracking</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 bg-success rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-text-primary">Community Reviews & Real-time Feedback</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 bg-success rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-text-primary">Transparent Pricing - No Hidden Fees</span>
+                            </div>
+                        </div>
+
+                        <button class="btn-secondary">
+                            <svg class="inline w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 1L5 6v4c0 5.55 3.84 9.74 9 9.74s9-4.19 9-9.74V6l-5-5z"/>
+                            </svg>
+                            Learn More About Safety
+                        </button>
+                    </div>
+
+                    <!-- Emergency Contacts -->
+                    <div class="bg-white rounded-xl p-6 shadow-card">
+                        <h3 class="text-xl font-bold text-text-primary mb-4">Emergency Contacts</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-error-50 rounded-lg">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 bg-error rounded-full flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold text-text-primary">Police Emergency</div>
+                                        <div class="text-sm text-text-secondary">24/7 Available</div>
+                                    </div>
+                                </div>
+                                <div class="text-lg font-bold text-error">100</div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-3 bg-success-50 rounded-lg">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 bg-success rounded-full flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 1L5 6v4c0 5.55 3.84 9.74 9 9.74s9-4.19 9-9.74V6l-5-5z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold text-text-primary">YatraMarg Support</div>
+                                        <div class="text-sm text-text-secondary">Instant Response</div>
+                                    </div>
+                                </div>
+                                <div class="text-lg font-bold text-success">+91 98765 43210</div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-3 bg-secondary-50 rounded-lg">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold text-text-primary">Tourist Helpline</div>
+                                        <div class="text-sm text-text-secondary">Government Support</div>
+                                    </div>
+                                </div>
+                                <div class="text-lg font-bold text-secondary">1363</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                        <span class="text-xl font-bold font-accent">YatraMarg</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        Discover Real India, Budget-Friendly Adventures. Your trusted companion for authentic, affordable journeys.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-quick">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-quick">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-quick">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z.017.017"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="explore_stays.html" class="text-gray-300 hover:text-primary transition-quick">Explore Stays</a></li>
+                        <li><a href="connect_with_guides.html" class="text-gray-300 hover:text-primary transition-quick">Find Guides</a></li>
+                        <li><a href="plan_your_journey.html" class="text-gray-300 hover:text-primary transition-quick">Plan Journey</a></li>
+                        <li><a href="community_stories.html" class="text-gray-300 hover:text-primary transition-quick">Community</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-quick">Safety Hub</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-quick">Emergency Contacts</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-quick">Travel Insurance</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-quick">Help Center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center space-x-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span>hello@yatramarg.com</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-4 h-4 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span>Mumbai, Maharashtra, India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    © 2025 YatraMarg. All Rights Reserved. | 
+                    <a href="javascript:void(0)" class="text-primary hover:text-primary-400 transition-quick">Privacy Policy</a> | 
+                    <a href="javascript:void(0)" class="text-primary hover:text-primary-400 transition-quick">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactive Features -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Filter Tabs Functionality
+        const filterTabs = document.querySelectorAll('.filter-tab');
+        const guideCards = document.querySelectorAll('.guide-card');
+
+        // Add CSS for filter tabs
+        const style = document.createElement('style');
+        style.textContent = `
+            .filter-tab {
+                padding: 0.5rem 1rem;
+                border-radius: 9999px;
+                font-size: 0.875rem;
+                font-weight: 500;
+                transition: all 200ms ease-out;
+                border: 2px solid transparent;
+                background-color: white;
+                color: #7F8C8D;
+                cursor: pointer;
+            }
+            .filter-tab:hover {
+                background-color: #FDF2E9;
+                color: #E67E22;
+            }
+            .filter-tab.active {
+                background-color: #E67E22;
+                color: white;
+                border-color: #E67E22;
+            }
+        `;
+        document.head.appendChild(style);
+
+        filterTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs
+                filterTabs.forEach(t => t.classList.remove('active'));
+                // Add active class to clicked tab
+                tab.classList.add('active');
+
+                const filter = tab.getAttribute('data-filter');
+                
+                // Filter guide cards
+                guideCards.forEach(card => {
+                    if (filter === 'all') {
+                        card.style.display = 'block';
+                    } else {
+                        const categories = card.getAttribute('data-category');
+                        if (categories && categories.includes(filter)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+
+                // Update results count
+                const visibleCards = Array.from(guideCards).filter(card => 
+                    card.style.display !== 'none'
+                ).length;
+                
+                const countElement = document.querySelector('.text-sm.text-text-secondary span');
+                if (countElement) {
+                    countElement.textContent = visibleCards;
+                }
+            });
+        });
+
+        // Search Functionality
+        const searchInput = document.getElementById('guide-search');
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            guideCards.forEach(card => {
+                const guideName = card.querySelector('h3').textContent.toLowerCase();
+                const guideLocation = card.querySelector('p').textContent.toLowerCase();
+                const guideTags = Array.from(card.querySelectorAll('.px-2')).map(tag => 
+                    tag.textContent.toLowerCase()
+                ).join(' ');
+                
+                const searchContent = `${guideName} ${guideLocation} ${guideTags}`;
+                
+                if (searchContent.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Message Button Functionality
+        document.addEventListener('click', (e) => {
+            if (e.target.textContent.includes('Message') || e.target.closest('button')?.textContent.includes('Message')) {
+                e.preventDefault();
+                alert('Instant messaging feature will open here. Connect directly with your chosen guide!');
+            }
+        });
+
+        // View Profile Button Functionality
+        document.addEventListener('click', (e) => {
+            if (e.target.textContent.includes('View') || e.target.closest('button')?.textContent.includes('View')) {
+                e.preventDefault();
+                alert('Detailed guide profile with portfolio, reviews, and booking options will open here.');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
